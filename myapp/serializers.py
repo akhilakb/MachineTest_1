@@ -9,4 +9,4 @@ class CategorySerializer(serializers.ModelSerializer):
 class FoodDetailsSerializer(serializers.ModelSerializer):
     class Meta:
         model=FoodDetails
-        field="__all__"
+        fields="__all__"

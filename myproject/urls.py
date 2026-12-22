@@ -30,4 +30,4 @@ urlpatterns = [
     path("singlecategory/<int:id>/",views.single_category),
     path("updatecategory/<int:id>/",views.update_category),
     path("deletecategory/<int:id>",views.delete_category)
-]
+ ]
